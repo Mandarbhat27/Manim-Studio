@@ -75,6 +75,7 @@ python -m pip install -e ".[dev]"
 
 - [Installation](getting-started/installation.md)
 - [Quick Start](getting-started/quick-start.md)
+- [Examples](examples/index.md)
 - [Project Model](concepts/project-model.md)
 - [CLI Reference](reference/cli.md)
 - [MCP Overview](mcp/index.md)
